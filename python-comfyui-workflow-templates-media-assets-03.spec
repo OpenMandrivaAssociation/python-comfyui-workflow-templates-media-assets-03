@@ -1,5 +1,5 @@
 Name:		python-comfyui-workflow-templates-media-assets-03
-Version:	0.1.4
+Version:	0.1.6
 Release:	1
 Summary:	Workflow template preview assets for ComfyUI
 License:	MIT
